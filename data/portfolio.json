@@ -1,0 +1,106 @@
+[
+  {
+    "name": "NovaPay",
+    "strategy": "Venture Capital",
+    "sector": "Payments",
+    "geography": "UK",
+    "business_model": "B2B cross-border payments platform for SMEs. Holds an FCA e-money licence. Processes multi-currency transactions across 40 countries.",
+    "regulatory_bodies": ["FCA", "PRA"],
+    "key_regulatory_risks": [
+      "e-money licence scope limitations",
+      "FCA consumer duty compliance",
+      "PSD2 / PSR exposure"
+    ]
+  },
+  {
+    "name": "ClearLend",
+    "strategy": "Private Credit",
+    "sector": "Lending",
+    "geography": "Canada",
+    "business_model": "Direct lender to mid-market Canadian businesses. Operates under provincial lending frameworks. Not deposit-taking.",
+    "regulatory_bodies": ["OSFI", "Provincial regulators"],
+    "key_regulatory_risks": [
+      "Basel IV capital requirement changes",
+      "OSFI stress testing guidelines",
+      "interest rate environment sensitivity"
+    ]
+  },
+  {
+    "name": "UrbanVault",
+    "strategy": "Real Estate",
+    "sector": "PropTech",
+    "geography": "US",
+    "business_model": "Technology-enabled commercial real estate investment platform. Offers fractional ownership via SEC-registered securities.",
+    "regulatory_bodies": ["SEC", "FINRA"],
+    "key_regulatory_risks": [
+      "SEC Reg A+ compliance",
+      "changing REIT qualification rules",
+      "interest rate sensitivity on cap rates"
+    ]
+  },
+  {
+    "name": "ShieldLife",
+    "strategy": "Private Equity",
+    "sector": "Insurance",
+    "geography": "EU",
+    "business_model": "Digital-first life insurance provider operating across Germany, France, and the Netherlands under Solvency II framework.",
+    "regulatory_bodies": ["EBA", "BaFin", "ACPR"],
+    "key_regulatory_risks": [
+      "Solvency II capital buffers",
+      "EIOPA digital insurance guidelines",
+      "AI Act compliance for underwriting models"
+    ]
+  },
+  {
+    "name": "NestFi",
+    "strategy": "Venture Capital",
+    "sector": "Neobanking",
+    "geography": "UK",
+    "business_model": "Consumer neobank targeting young professionals. Holds an FCA banking licence. Offers current accounts, savings, and early wage access.",
+    "regulatory_bodies": ["FCA", "PRA"],
+    "key_regulatory_risks": [
+      "FSCS deposit protection obligations",
+      "PRA capital adequacy requirements",
+      "FCA Consumer Duty ongoing compliance"
+    ]
+  },
+  {
+    "name": "TradeBridge",
+    "strategy": "Private Credit",
+    "sector": "Trade Finance",
+    "geography": "US",
+    "business_model": "Supply chain finance platform providing receivables financing to mid-market US manufacturers. SEC-registered investment adviser.",
+    "regulatory_bodies": ["SEC", "OCC"],
+    "key_regulatory_risks": [
+      "OCC fintech charter developments",
+      "Basel III endgame exposure through bank partners",
+      "AML/KYC obligations"
+    ]
+  },
+  {
+    "name": "ArcWealth",
+    "strategy": "Private Wealth",
+    "sector": "Wealth Management",
+    "geography": "Canada",
+    "business_model": "Digital family office platform serving UHNW Canadian families. Registered portfolio manager under OSC.",
+    "regulatory_bodies": ["OSC", "IIROC", "OSFI"],
+    "key_regulatory_risks": [
+      "OSC registration requirements",
+      "FINTRAC AML obligations",
+      "CRS/FATCA cross-border reporting"
+    ]
+  },
+  {
+    "name": "BlockSettle",
+    "strategy": "Venture Capital",
+    "sector": "Crypto / Digital Assets",
+    "geography": "EU",
+    "business_model": "Institutional crypto settlement infrastructure. Operating under MiCA framework preparation. Provides custody and settlement for asset managers.",
+    "regulatory_bodies": ["EBA", "ESMA", "MiCA framework"],
+    "key_regulatory_risks": [
+      "MiCA full implementation timeline",
+      "ESMA crypto asset classification",
+      "custody regulation evolution"
+    ]
+  }
+]
